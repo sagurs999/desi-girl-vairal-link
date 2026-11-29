@@ -279,6 +279,14 @@ const videos = [
   category: "Trending",
   thumbnail: "https://i.ibb.co/v6DBkV7n/Screenshot-2026-11-26-19-21-57-97-40deb401b9ffe8e1df2f1cc5ba480b12.jpg"
  },
+
+ {
+  id: "zmo1er91u8i2",
+  url:  "https://playmogo.com/e/zmo1er91u8i2",
+  title:  "Morning Love 2026 720p HEVC WeB-DL HINDI 2CH x265",
+  category: "Hot Video",
+  thumbnail: "https://i.ibb.co/4RVt3GGM/Screenshot-2026-11-29-19-09-57-20-99c04817c0de5652397fc8b56c3b3817.jpg"
+ },
    
 ];
 
